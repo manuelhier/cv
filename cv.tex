@@ -34,8 +34,11 @@
 %----------------------------------------------------------------------------------------
 
 % % fontspec allows you to use TTF/OTF fonts directly
-% \usepackage{fontspec}
+\usepackage{lmodern}                  % Scalable serif font
+\usepackage{fontspec}    
 % \defaultfontfeatures{Ligatures=TeX}
+\setmainfont{Arial}
+
 
 % % modified for ShareLaTeX use
 % \setmainfont[
@@ -115,7 +118,8 @@
     \textbf{#1} & \hfill &  #2 \\[3.75pt]
     \end{tabularx}
     \begin{minipage}[t]{\linewidth}
-    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=3pt,label=--]
+    % \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=3pt,label=--]
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=3pt]
     }
     {
     \end{itemize}
@@ -132,90 +136,79 @@
 % non-numbered pages
 \pagestyle{empty} 
 
-%----------------------------------------------------------------------------------------
-%	TITLE
-%----------------------------------------------------------------------------------------
-
-% \begin{tabularx}{\linewidth}{ @{}X X@{} }
-% \huge{Your Name}\vspace{2pt} & \hfill \emoji{incoming-envelope} email@email.com \\
-% \raisebox{-0.05\height}\faGithub\ username \ | \
-% \raisebox{-0.00\height}\faLinkedin\ username \ | \ \raisebox{-0.05\height}\faGlobe \ mysite.com  & \hfill \emoji{calling} number
-% \end{tabularx}
 
 \begin{tabularx}{\linewidth}{@{} C @{}}
-\Huge{Manuel Rettig} \\[7.5pt]
-\href{https://github.com/manuelhier}{\raisebox{-0.05\height}\faGithub\ manuelhier} \ $|$ \ 
-\href{https://linkedin.com/in/manuelrettig}{\raisebox{-0.05\height}\faLinkedin\ manuelrettig} \ $|$ \ 
+\Huge{Manuel Rettig} \\[5pt]
+Luetzowstr. 32, 76199 Karlsruhe, Germany \\[5pt]
+% \href{https://github.com/manuelhier}{\raisebox{-0.05\height}\faGithub\ manuelhier} \ $|$ \ 
 % \href{https://mysite.com}{\raisebox{-0.05\height}\faGlobe \ mysite.com} \ $|$ \ 
 \href{mailto:manuel.rettig@mail.de}{\raisebox{-0.05\height}\faEnvelope \ manuel.rettig@mail.de} \ $|$ \ 
-\href{tel:+4915735468871}{\raisebox{-0.05\height}\faMobile \ +49 1573 5468871} \\
+\href{tel:+4915735468871}{\raisebox{-0.05\height}\faMobile \ +49 157 35468871} \ $|$ \ 
+\href{https://linkedin.com/in/manuelrettig}{\raisebox{-0.05\height}\faLinkedin\ manuelrettig} \\
 \end{tabularx}
 
-%----------------------------------------------------------------------------------------
-% EXPERIENCE SECTIONS
-%----------------------------------------------------------------------------------------
+% \section{Creating value for Humans}
+% % This CV can also be automatically complied and published using GitHub Actions. For details, \href{}{click here}.
+% I want to create sustainable value for humans through passion for technology, business and the journey to understanding myself to be able to inspire the people arround me. Creating values for humans.  
 
-%Interests/ Keywords/ Summary
-% \section{Summary}
-\section{Creating value for Humans}
-% This CV can also be automatically complied and published using GitHub Actions. For details, \href{}{click here}.
-
-I want to create sustainable value for humans through passion for technology, business and the journey to understanding myself to be able to inspire the people arround me. Creating values for humans.  
-
-%Experience
-\section{Work Experience}
-
-\begin{jobshort}{Kanzlei Storz \& Kollegen, Karlsruhe}{May 2020 - Jun 2024}
-long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap
-\end{jobshort}
-
-\begin{joblong}{United Internet AG, Karlsruhe}{Oct 2023 - Sep 2026}
-\item \textit{IONOS SE}: Software Engineering to advance microservice architecture and investigate differences between traditional REST based API-Design and GraphQL.
-\item \textit{1\&1 Mail & Media Applications SE}: Data Science and Business Analysis; Understanding differences in user-features throughout age categories; Understanding the benefits, risks and viability of supporting knowledge dependet work (Business Engineering) with generative AI.
-\item \textit{1\&1 Telecommunication SE}: AI Empowerment through Evaluation; Conceptualization of a evaluation framework of GenAI based Chatbots in the realm of Customer Services through the use of Encoder-Models and LLM-as-a-Judge approaches in combination with human based feedback and expert evaluation in edge-cases.
-\end{joblong}
-  
-%Projects
-\section{Projects}
-
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{Some Project} & \hfill \href{https://some-link.com}{Link to Demo} \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width}  \\
-\end{tabularx}
-
-%----------------------------------------------------------------------------------------
-%	EDUCATION
-%----------------------------------------------------------------------------------------
 \section{Education}
 \begin{tabularx}{\linewidth}{@{}l X@{}}	
-% 2030 - present & PhD (Subject) at \textbf{University} \hfill \normalsize (GPA: 4.0/4.0) \\
-
-\textbf{2026} & B.Sc. Wirtschaftsinformatik - Software Engineering (DHBW Karlsruhe) \hfill (Ø 1.5) \\ 
-
-\textbf{2022} & Internationales Abitur (Friedrich-List-Schule, Karlsruhe) \hfill  (Ø 1.2) \\
-
-\textbf{2019} & Mittlere Reife (Realschule Rüppurr, Karlsruhe) \hfill  (Ø 1.8) \\
+\textbf{2023 -- Present} & 
+\textbf{B.Sc. Business Information Systems – Software Engineering} \\
+& Baden-Wuerttemberg Cooperative State University (DHBW), Karlsruhe \\[6pt]
+\textbf{2019 -- 2022} & 
+\textbf{International Abitur} \\
+& Friedrich-List-Schule, Karlsruhe \hfill GPA: 1.2 \\[6pt]
+\textbf{2013 -- 2019} & 
+\textbf{Secondary School Certificate} \\
+& Realschule Rueppurr, Karlsruhe \hfill GPA: 1.8 \\
 \end{tabularx}
 
-%----------------------------------------------------------------------------------------
-%	PUBLICATIONS
-%----------------------------------------------------------------------------------------
-\section{Publications}
-\begin{refsection}[citations.bib]
-\nocite{*}
-\printbibliography[heading=none]
-\end{refsection}
+\section{Academic Interests}
 
-%----------------------------------------------------------------------------------------
-%	SKILLS
-%----------------------------------------------------------------------------------------
+Technology and Society • Digital Innovation • Intercultural Communication • Sustainable Systems
+
+\section{Work Experience}
+
+\begin{joblong}{United Internet AG, Karlsruhe}{Oct 2023 - Present}
+\item Contributed to next-generation microservice architecture and API design.
+\item Applied data science methods to analyze user features across demographic groups.
+\item Collaborated across teams in software engineering, business analysis and product development.
+\item Bachelor's Thesis (in progress): Evaluation framework for generative AI customer service chatbots.
+\end{joblong}
+
+\begin{jobshort}{Federal Agency for Technical Relief (THW)}{Sep 2022 -- Apr 2023}
+Federal Voluntary Service (BFD) in civil protection, supporting administrative and logistical processes.
+\end{jobshort}
+
+\begin{jobshort}{Kanzlei Storz \& Kollegen, Karlsruhe}{May 2020 -- Jun 2024}
+Supported digitalization, document management, and organizational processes in a legal office.
+\end{jobshort}
+
+\section{Extracurricular Activities}
+
+\begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=3pt]
+\item \textbf{DHBW Buddy Program:} Supporting incoming international exchange students in their academic and social integration while serving as a personal point of contact throughout their semester abroad.
+\item \textbf{Sozial-Treff 88 e.V.:} Started assisting at a community kitchen in weekly meal preparation and service.
+\item Visiting participant at the annual Business Information Systems conference (September 2025).
+\end{itemize}
+
+\section{International Experience}
+
+\begin{tabularx}{\linewidth}{@{}l X@{}}	
+\textbf{2024} & \textbf{Short-Term Academic Program, Mumbai, India} -- Intercultural exchange program in cooperation between IGTC and DHBW Karlsruhe, focusing on global perspectives in business. \\
+\end{tabularx}
+
 \section{Skills}
+
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-Some Skills &  \normalsize{This, That, Some of this and that etc.}\\
-Some More Skills  &  \normalsize{Also some more of this, Some more that, And some of this and that etc.}\\  
+\textbf{Programming} & Java, Python, SQL; object-oriented programming; data processing and storage \\[4pt]
+\textbf{Technologies} & Web technologies, distributed systems, data analytics, AI systems \\[4pt]
+\textbf{Professional} & Analytical thinking, structured self-organization, interdisciplinary collaboration \\[4pt]
+\textbf{Languages} & German (native), English (C1; fluent in academic and professional contexts) \\
 \end{tabularx}
 
 \vfill
-\center{\footnotesize Last updated: \today}
+% \center{\footnotesize Last updated: \today}
 
 \end{document}

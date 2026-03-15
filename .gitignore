@@ -48,6 +48,9 @@ rubber.cache
 # latexrun
 latex.out/
 
+# latexmk output directory
+out/
+
 ## Auxiliary and intermediate files from other packages:
 # algorithms
 *.alg
