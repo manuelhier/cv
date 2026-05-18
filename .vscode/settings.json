@@ -1,25 +1,114 @@
 {
+  // ============================================================================
+  // LATEX WORKSHOP EXTENSION SETTINGS - DOCKER-FIRST CONFIGURATION
+  // ============================================================================
+  // This template uses Docker for all builds (like Overleaf)
+  // Press Ctrl+Enter to build → LaTeX Workshop triggers Docker automatically
+  // No local LaTeX installation needed!
+
+  // ============================================================================
+  // DOCKER BUILD CONFIGURATION (Built-in LaTeX Workshop Docker support)
+  // ============================================================================
+
+  // Enable Docker-based building via LaTeX Workshop's native Docker support
   "latex-workshop.docker.enabled": true,
-  "latex-workshop.docker.image.latex": "texlive/texlive:latest",
-  "latex-workshop.latex.outDir": "%DIR%/out",
-  "latex-workshop.latex.recipes": [
-    {
-      "name": "latexmk (xelatex)",
-      "tools": ["latexmk-xelatex"]
-    }
-  ],
+  "latex-workshop.docker.image.latex": "texlive/texlive:latest-full",
+
+  // ============================================================================
+  // LATEX BUILD TOOLS AND RECIPES
+  // ============================================================================
+
+  // Define xelatex-latexmk as a build tool
   "latex-workshop.latex.tools": [
     {
-      "name": "latexmk-xelatex",
+      "name": "xelatex-latexmk",
       "command": "latexmk",
       "args": [
         "-xelatex",
-        "-synctex=1",
         "-interaction=nonstopmode",
-        "-outdir=%OUTDIR%",
+        "-synctex=1",
+        "-file-line-error",
+        "-shell-escape",
         "%DOC%"
       ]
     }
   ],
-  "latex-workshop.view.pdf.viewer": "tab"
+
+  // Define build recipes
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "[Docker] Latexmk ➜ PDF",
+      "tools": [
+        "xelatex-latexmk"
+      ]
+    }
+  ],
+
+  // ============================================================================
+  // LATEX WORKSHOP CORE SETTINGS
+  // ============================================================================
+
+  // Auto-build on file save
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  // Auto-clean on successful build
+  "latex-workshop.latex.autoClean.run": "onSucceeded",
+  // Disable clean and retry on failure
+  "latex-workshop.latex.autoBuild.cleanAndRetry.enabled": false,
+  // Clean subfolder enabled
+  "latex-workshop.latex.clean.subfolder.enabled": true,
+  // Show root file in status bar
+  "latex-workshop.latex.build.rootfileInStatus": true,
+  // Identify root file by \begin{document}
+  "latex-workshop.latex.rootFile.indicator": "\\begin{document}",
+  // Enable citation backend intellisense
+  "latex-workshop.intellisense.citation.backend": "biblatex",
+  // Enable LaTeX formatting
+  "latex-workshop.formatting.latex": "tex-fmt",
+
+  // PDF viewer settings
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.view.pdf.zoom": "page-width",
+  "latex-workshop.synctex.afterBuild.enabled": true,
+  "latex-workshop.view.pdf.internal.synctex.keybinding": "double-click",
+
+  // Show build on save notification
+  "latex-workshop.showBuildOnSave": true,
+
+  // Show context menu
+  "latex-workshop.showContextMenu": true,
+
+  // ============================================================================
+  // SPELL CHECK SETTINGS (German + English)
+  // ============================================================================
+
+  "spellright.language": [
+      "de_DE",
+      "en_US"
+  ],
+  "spellright.documentTypes": [
+      "markdown",
+      "plaintext",
+      "latex",
+      "bibtex"
+  ],
+  "spellright.ignoreRegExps": [
+      "\\\\cite{.*}",
+      "\\\\ref{.*}",
+      "\\\\label{.*}",
+      "\\\\ac{.*}"
+  ],
+
+  // ============================================================================
+  // EDITOR SETTINGS
+  // ============================================================================
+
+  "editor.wordWrap": "on",
+  "editor.formatOnSave": false,
+  "[latex]": {
+    "editor.defaultFormatter": null,
+    "editor.formatOnSave": false
+  },
+  "[bibtex]": {
+    "editor.defaultFormatter": null
+  }
 }
