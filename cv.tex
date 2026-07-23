@@ -1,5 +1,8 @@
 \documentclass[a4paper,12pt]{article}
 
+% Language
+\usepackage[ngerman]{babel}
+
 % Font: sans-serif via TeX Gyre Heros (Helvetica clone)
 \usepackage{fontspec}
 \defaultfontfeatures{Ligatures=TeX}
@@ -24,6 +27,7 @@
 \usepackage[dvipsnames]{xcolor}
 \definecolor{linkcolour}{rgb}{0,0.2,0.6}
 % \definecolor{linkcolour}{rgb}{0,0,0}
+\definecolor{rulecolour}{rgb}{0.4,0.4,0.4}
 \hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
 
 % Icons
@@ -60,5 +64,10 @@
 
 % English version (page 2)
 % \input{tex/cv_english.tex}
+
+\newpage
+
+% Cover letter / Anschreiben (DIN 5008 Form B)
+\input{tex/anschreiben.tex}
 
 \end{document}

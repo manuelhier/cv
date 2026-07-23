@@ -1,0 +1,82 @@
+% ── Persönliche Daten (hier anpassen) ────────────────────────────────────────
+\newcommand{\AbsenderName}{Manuel Rettig}
+\newcommand{\AbsenderStrasse}{Lützowstr. 32}
+\newcommand{\AbsenderOrt}{76199 Karlsruhe}
+\newcommand{\AbsenderEmail}{manuel.rettig@mail.de}
+\newcommand{\AbsenderTel}{+49\,1573\,5468871}
+\newcommand{\AbsenderBriefkopfOrt}{Karlsruhe}
+
+\newgeometry{left=24.1mm, right=20mm, top=10mm, bottom=20mm}
+
+% ── Briefkopf (identisch mit Lebenslauf) ─────────────────────────────────────
+{\fontspec{TeX Gyre Termes}%
+  \begin{tabularx}{\linewidth}{@{} C @{}}
+    \Huge{\AbsenderName} \\[8pt]
+    \large{%
+      \href{mailto:\AbsenderEmail}{\raisebox{-0.05\height}\faEnvelope~\AbsenderEmail}
+      ~$|$~
+      \href{tel:\AbsenderTel}{\raisebox{-0.05\height}\faMobile~\AbsenderTel}
+    } \\
+  \end{tabularx}}
+
+\vspace{3mm}
+% \hrule
+\vspace{10mm}
+
+% ── Absender-Rückadresse (Kurzform über Empfängeranschrift, DIN 5008) ─────────
+{\small\color{gray}%
+  \AbsenderName{} · \AbsenderStrasse{} · \AbsenderOrt
+}
+
+\vspace{2mm}
+
+% ── Empfängeranschrift ────────────────────────────────────────────────────────
+Unternehmen GmbH \\
+z.\,Hd. Vorname Nachname \\
+Musterstraße 1 \\
+12345 Musterstadt
+
+\vspace{10mm}
+
+% ── Datum (rechtsbündig, DIN 5008) ───────────────────────────────────────────
+\begin{flushright}
+  \AbsenderBriefkopfOrt, den \today
+\end{flushright}
+
+\vspace{6mm}
+
+% ── Betreff (fett, ohne „Betreff:", DIN 5008) ────────────────────────────────
+{\fontspec{TeX Gyre Termes}\Large\textsc{Bewerbung als [Stellenbezeichnung]}}
+
+\vspace{8mm}
+
+% ── Anrede ───────────────────────────────────────────────────────────────────
+Guten Tag,
+
+% ── Einleitung ───────────────────────────────────────────────────────────────
+mit großem Interesse habe ich Ihre oben genannte Stellenausschreibung gelesen und möchte mich hiermut um diese bewerben. [Kurze Erläuterung, warum genau dieses Unternehmen und diese Stelle angestrebt werden.]
+
+% ── Hauptteil ────────────────────────────────────────────────────────────────
+[Relevante Erfahrungen, Kompetenzen und Erfolge beschreiben, die direkt zum Anforderungsprofil passen. Konkrete Beispiele aus dem bisherigen Werdegang einbringen.]
+
+[Bezug zum Unternehmen herstellen: Was reizt an der Aufgabe, was kann man einbringen, welchen Mehrwert bietet man?]
+
+% ── Schlussparagraph ─────────────────────────────────────────────────────────
+Über die Möglichkeit, mich in einem persönlichen Gespräch vorzustellen und mehr über die Position zu erfahren, freue ich mich sehr. Meine vollständigen Bewerbungsunterlagen füge ich bei.
+
+\vspace{8mm}
+
+Mit freundlichen Grüßen
+
+\vspace{8mm}
+
+\AbsenderName
+
+\vfill
+
+% ── Anlagen ──────────────────────────────────────────────────────────────────
+{Anlagen: Immatrikulationsbescheinigung, Notenbescheinigung, Abiturzeugnis}
+
+\vfill
+
+\restoregeometry
